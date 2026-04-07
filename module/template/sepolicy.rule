@@ -1,1 +1,1 @@
-allow adbd adbd process execmem
+allow audioserver audioserver process execmem
